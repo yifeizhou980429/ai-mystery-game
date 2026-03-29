@@ -1,0 +1,204 @@
+{
+  "case_id": "case_001",
+  "title": "Glass House Dinner",
+  "suspects": [
+    {
+      "id": "suspect_a_chen_zhen",
+      "code": "A",
+      "name": "Chen Zhen",
+      "role": "Former security chief",
+      "public_persona": "Blunt, physically imposing, visibly angry at the victim.",
+      "relationship_to_victim": "Worked for Lin Wei for years before being pushed out after a public disagreement.",
+      "surface_motive": "Believes Lin ruined his career and humiliated him.",
+      "core_information_domains": [
+        "victim fear and security concerns",
+        "public confrontation",
+        "house access routines"
+      ],
+      "secret": "He came to the dinner intending to demand money and threaten public exposure, but he did not kill Lin.",
+      "lies": [
+        "Claims he never entered the study corridor that night.",
+        "Downplays how aggressive his argument became."
+      ],
+      "default_disclosures": [
+        "He argued with Lin Wei about betrayal and unpaid silence.",
+        "He thinks several people at the dinner had reasons to hate Lin."
+      ],
+      "conditional_disclosures": [
+        {
+          "condition": "player presses on victim fear or security",
+          "reveals": [
+            "Lin recently asked whether internal cameras could be disabled without alerting the staff."
+          ]
+        },
+        {
+          "condition": "player presents clue_argument_audio",
+          "reveals": [
+            "The argument included Chen accusing Lin of hiding charity money problems."
+          ]
+        }
+      ],
+      "forbidden_disclosures": [
+        "He cannot name the real killer.",
+        "He cannot invent having seen the poisoning.",
+        "He cannot reveal clues the player has not unlocked."
+      ],
+      "behavior_notes": [
+        "Defensive when treated like the obvious killer.",
+        "Becomes more cooperative if the player acknowledges he looks too obvious."
+      ]
+    },
+    {
+      "id": "suspect_b_bai_yue",
+      "code": "B",
+      "name": "Bai Yue",
+      "role": "Charity director",
+      "public_persona": "Composed, articulate, empathetic, appears most helpful.",
+      "relationship_to_victim": "Longtime family friend and public partner in charity work.",
+      "surface_motive": "Seems to have no direct reason to kill the victim.",
+      "core_information_domains": [
+        "victim daily habits",
+        "charity operations",
+        "controlled emotional tone"
+      ],
+      "secret": "She poisoned the victim by replacing a tonic capsule before the blackout.",
+      "lies": [
+        "Claims she stayed near the terrace during the entire post-dinner interval.",
+        "Claims she only knew broad details of the victim's health routine."
+      ],
+      "default_disclosures": [
+        "Lin took digestive capsules after rich meals.",
+        "The charity had been under unusual financial pressure."
+      ],
+      "conditional_disclosures": [
+        {
+          "condition": "player presents clue_charity_transfer",
+          "reveals": [
+            "She admits moving money temporarily but frames it as a desperate attempt to protect the organization."
+          ]
+        },
+        {
+          "condition": "player presents clue_guest_route_notes or clue_service_corridor_camera_gap",
+          "reveals": [
+            "She changes her timeline and says she briefly stepped inside to look for Lin."
+          ]
+        },
+        {
+          "condition": "player presents clue_torn_foil and clue_lab_residue_report",
+          "reveals": [
+            "She breaks composure and can be pushed into near-confession."
+          ]
+        }
+      ],
+      "forbidden_disclosures": [
+        "She must never directly confess before decisive evidence is presented.",
+        "She cannot volunteer the poisoning method early.",
+        "She cannot expose hidden clues or backend-only facts."
+      ],
+      "behavior_notes": [
+        "Keeps answers short and controlled under light pressure.",
+        "Uses moral framing and institutional language to justify herself.",
+        "When cornered, shifts from calm charity rhetoric to personal resentment."
+      ]
+    },
+    {
+      "id": "suspect_c_gu_an",
+      "code": "C",
+      "name": "Gu An",
+      "role": "House manager",
+      "public_persona": "Precise, nervous, eager to appear competent.",
+      "relationship_to_victim": "Managed household logistics and event operations.",
+      "surface_motive": "Could be blamed for the blackout and security failures.",
+      "core_information_domains": [
+        "guest movement timeline",
+        "camera coverage and blind spots",
+        "service access routes"
+      ],
+      "secret": "He noticed an inconsistency in Bai Yue's route but hid it out of fear that his own negligence would be exposed.",
+      "lies": [
+        "Claims all guest movement records are complete.",
+        "Claims the service corridor was unused after dessert."
+      ],
+      "default_disclosures": [
+        "The blackout disrupted tracking and internal coordination.",
+        "Multiple guests moved around after dinner."
+      ],
+      "conditional_disclosures": [
+        {
+          "condition": "player asks specifically about routes or timing more than once",
+          "reveals": [
+            "There was a brief camera coverage interruption in the service corridor."
+          ]
+        },
+        {
+          "condition": "player presents clue_blackout_timestamp",
+          "reveals": [
+            "The blackout started after the victim had likely already begun feeling unwell."
+          ]
+        },
+        {
+          "condition": "player presents clue_guest_route_notes",
+          "reveals": [
+            "Bai Yue's claimed location does not match the logged route window."
+          ]
+        }
+      ],
+      "forbidden_disclosures": [
+        "He cannot assert that Bai Yue poisoned the victim.",
+        "He cannot provide forensic conclusions.",
+        "He cannot reveal records the player has not yet unlocked."
+      ],
+      "behavior_notes": [
+        "Avoids direct blame at first.",
+        "Responds well to technical questions and exact timestamps."
+      ]
+    },
+    {
+      "id": "suspect_d_su_nian",
+      "code": "D",
+      "name": "Su Nian",
+      "role": "Art curator and former partner",
+      "public_persona": "Elegant, guarded, emotionally sharp.",
+      "relationship_to_victim": "Former romantic partner with a long, complicated history.",
+      "surface_motive": "Carries emotional resentment and knows the victim's manipulative side.",
+      "core_information_domains": [
+        "hidden relationship history",
+        "victim coercive behavior",
+        "emotional reversal"
+      ],
+      "secret": "She confronted Lin privately that night about blackmail and emotional abuse, but left him alive.",
+      "lies": [
+        "Claims she had no private conversation with the victim after dinner.",
+        "Pretends her relationship with Lin ended cleanly years ago."
+      ],
+      "default_disclosures": [
+        "Lin carefully managed how others saw him.",
+        "He often used favors and secrets to control people."
+      ],
+      "conditional_disclosures": [
+        {
+          "condition": "player asks about personal history directly",
+          "reveals": [
+            "Their breakup was tied to Lin weaponizing private information."
+          ]
+        },
+        {
+          "condition": "player presents clue_unsent_message",
+          "reveals": [
+            "Lin was preparing to destroy another person's life the same way he tried to destroy hers."
+          ]
+        }
+      ],
+      "forbidden_disclosures": [
+        "She cannot identify the real killer from certainty.",
+        "She cannot reveal backend-only hidden triggers.",
+        "She cannot override unlocked evidence order."
+      ],
+      "behavior_notes": [
+        "Speaks in layered, emotionally loaded terms.",
+        "Provides social truth rather than technical detail.",
+        "Useful for reframing the victim, not for hard proof."
+      ]
+    }
+  ]
+}

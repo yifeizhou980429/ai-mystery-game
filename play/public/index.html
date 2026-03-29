@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Mystery Game Demo</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="hero">
+        <p class="eyebrow">Single-Player Mystery Demo</p>
+        <h1>Glass House Dinner</h1>
+        <p id="synopsis" class="synopsis"></p>
+        <p id="providerInfo" class="provider"></p>
+        <div class="hero-actions">
+          <button id="startButton">Start New Session</button>
+          <button id="summaryButton" disabled>Request Summary</button>
+          <button id="hintButton" disabled>Request Hint</button>
+          <button id="advanceButton" disabled>Advance Phase</button>
+        </div>
+      </section>
+
+      <section class="grid">
+        <aside class="panel">
+          <h2>Session</h2>
+          <dl id="sessionMeta" class="meta"></dl>
+          <h2>Suspects</h2>
+          <ul id="suspectsList" class="list"></ul>
+          <h2>Unlocked Clues</h2>
+          <ul id="cluesList" class="list"></ul>
+        </aside>
+
+        <section class="panel transcript-panel">
+          <h2>Transcript</h2>
+          <div id="transcript" class="transcript"></div>
+          <form id="turnForm" class="composer">
+            <textarea
+              id="input"
+              placeholder="Ask a suspect, search a scene, inspect an item, present evidence, request hint, or accuse."
+              rows="3"
+              disabled
+            ></textarea>
+            <button type="submit" id="sendButton" disabled>Submit Turn</button>
+          </form>
+          <div class="examples">
+            <span>Examples:</span>
+            <button data-prompt="Ask Chen what happened during dinner.">Ask Chen</button>
+            <button data-prompt="Search the terrace.">Search terrace</button>
+            <button data-prompt="Search the study.">Search study</button>
+            <button data-prompt="Present the charity transfer evidence to Bai Yue.">Present clue</button>
+            <button data-prompt="Accuse Bai Yue. She poisoned Lin by replacing the tonic capsule because Lin was going to expose the charity funds. The key clue is the torn foil.">Accuse Bai Yue</button>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+  </html>
